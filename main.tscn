@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bklxjkpf1ssj8"]
+
+[ext_resource type="PackedScene" uid="uid://dkteqy7abl2a0" path="res://ball.tscn" id="1_dc568"]
+[ext_resource type="Script" path="res://main.gd" id="1_ucuew"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_ucuew")
+
+[node name="Node2D" parent="." instance=ExtResource("1_dc568")]
+position = Vector2(131, 202)
+
+[node name="Node2D2" parent="." instance=ExtResource("1_dc568")]
+position = Vector2(209, 205)
